@@ -9,7 +9,24 @@
 > *Note:* The 3.8.3 and 1.9.X R4 packages are stable and no longer receiving updates, the R4B packages will be on the Firely SDK 4.x+
 
 ## Support, AspNetCore and Owin
-3.8.3
+4.2.1-beta1
+* Update to the 4.2.1 Firely R4B package(s)
+* Remove the Citation/ref-1 workarounds
+* Update the upload all examples unit test to download the tgz from the HL7 server (and exclude the known failing examples), and remove the examples.zip file
+* Better support for reverse proxies - X-Forwarded-Prefix is now handled and on by default [better support for YARP](https://microsoft.github.io/reverse-proxy/articles/transforms.html)
+
+4.1.0-beta1 (First R4B version)
+* Update to the 4.1.0 Firely R4B package(s)
+* Added Validation support to the demo FileSystemServer (using core StructureDefinitions, and any that are in the server)
+* Workaround for bad ref-1 invariant
+* Workaround for the Citation resource half inclusion in the Firely SDK
+* aspnetcore FacadeBuilder now uses the new JSON formatter by default (can manually register the old JSON formatter if needed)
+* logging from the controllder now writes to any loggers injected via dependency injection
+* Update the unit tests
+* added net6.0 as one of the output targets
+* dropped support for netcore2.2 and netcore3.0
+
+3.8.3 (Last of the R4 packages, moving up to work directly on R4B)
 * Update for 3.8.3 SDK
 * minor bug fix on formatter to be more tolerant of resources not having the resourceBase set by the facade model provided
 * HTML formatter enhanced
