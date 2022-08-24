@@ -11,9 +11,11 @@
 ## Support, AspNetCore and Owin
 4.2.1-beta1
 * Update to the 4.2.1 Firely R4B package(s)
+* Inclusion of helper class in the Support package to perform the Canonical Resource Versioning evaluations
 * Remove the Citation/ref-1 workarounds
 * Update the upload all examples unit test to download the tgz from the HL7 server (and exclude the known failing examples), and remove the examples.zip file
 * Better support for reverse proxies - X-Forwarded-Prefix is now handled and on by default [better support for YARP](https://microsoft.github.io/reverse-proxy/articles/transforms.html)
+* update many of the owin/aspnet nuget packages
 
 4.1.0-beta1 (First R4B version)
 * Update to the 4.1.0 Firely R4B package(s)
