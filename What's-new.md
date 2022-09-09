@@ -9,6 +9,13 @@
 > *Note:* The 3.8.3 and 1.9.X R4 packages are stable and no longer receiving updates, the R4B packages will be on the Firely SDK 4.x+
 
 ## Support, AspNetCore and Owin
+4.2.1-beta4
+* FacadeBuilder now returns IMvcBuilder from the UseFhirController call (thanks @JoeHook)
+* Default implementation of processing a batch operationrequest now returns the correct batch or transaction response bundle type
+* subsetting via _summary=true the capability statement doesn't hit a null reference exception (if your implementation doesn't include a meta element)
+* Create or Update returned in the DemoFileSystem Server correctly depending on the request
+* profile validation in the DemoFileSystem via the $validate operation now passes the named profile to the validation call
+
 4.2.1-beta1
 * Update to the 4.2.1 Firely R4B package(s)
 * Inclusion of helper class in the Support package to perform the Canonical Resource Versioning evaluations
